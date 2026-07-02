@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Generated artifacts
+outputs/
+
+# Quick regeneration scripts (not part of core pipeline)
+gen_*.py
+
+# Report documents and logs
+*.DOCX
+*.DOC
+*.docx
+*.doc
+~$*
+对话记录.md
+报告生成 prompt.md
+数据字典_obesity_level.md
+52个测试.txt
+
+# Test cache
+.pytest_cache/
+.pytest_cache/
+
+# OS
+Thumbs.db
+.DS_Store
