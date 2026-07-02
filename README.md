@@ -5,7 +5,6 @@
 ## Quick Start
 
 ```bash
-cd "F:\Dingding\jupyterSpark\数据挖掘\大作业"
 pip install -r requirements.txt
 python main.py
 ```

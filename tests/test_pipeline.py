@@ -2,11 +2,10 @@
 测试套件：覆盖数据加载、EDA、预处理、模型、评估、端到端。
 
 运行:
-    cd "F:\Dingding\jupyterSpark\数据挖掘\大作业"
-    "F:\Dingding\datamining\Scripts\python.exe" -m pytest tests/ -v
+    python -m pytest tests/ -v
 
 快速模式（跳过调优，< 30 秒）:
-    "F:\Dingding\datamining\Scripts\python.exe" -m pytest tests/ -v -k "not slow"
+    python -m pytest tests/ -v -k "not slow"
 """
 import sys
 import os

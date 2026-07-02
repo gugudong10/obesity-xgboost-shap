@@ -17,6 +17,9 @@ venv/
 
 # Claude Code
 .claude/
+CLAUDE.md
+src/CLAUDE.md
+src/models/CLAUDE.md
 
 # Generated artifacts
 outputs/
